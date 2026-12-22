@@ -1,4 +1,4 @@
-# I'm Blizt | Clinical AI Specialist | Ph.D student in AI for Health System
+# I'm Blizt | Clinical AI Specialist | Ph.D student in Clinical Science
 
 ### 10+ Experience in the Software Development industry
 
@@ -12,7 +12,7 @@
 
 - 👨‍💻 All of my projects are available at **[https://www.linkedin.com/in/bliztripper/](https://www.linkedin.com/in/bliztripper/)**
 
-- 📝 I regularly write articles on **[https://bliztripper.github.io/myResume/](https://bliztripper.github.io/myResume/)**
+- 📝 I regularly write articles on **[https://arnontawong.fyi/)**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
